@@ -1,0 +1,1 @@
+Models popup rendering from the production widget regression test with synthetic data. This is test-fixture evidence, not a native GTK screenshot. No user configuration or conversation data is included.
